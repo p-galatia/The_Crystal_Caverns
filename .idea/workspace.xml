@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="2a3737cc-b20c-499c-ac88-317950ec1f47" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/The_Crystal_Caverns.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,7 +22,76 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {}
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/p-galatia/The_Crystal_Caverns.git",
+    "accountId": "76978377-4118-44a6-bb09-09ade1e73e24"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0036700107391172" />
+      <entry key="MS500" value="1.3258983390315253" />
+      <entry key="S2" value="1.8582687179254957" />
+      <entry key="S5" value="2.296392144708583" />
+      <entry key="S10" value="2.5798965653763384" />
+      <entry key="S30" value="2.9868680696890584" />
+      <entry key="S60" value="4.530418042579774" />
+      <entry key="M2" value="8.737555295427823" />
+      <entry key="M5" value="16.421946797791414" />
+      <entry key="M10" value="21.469381251733047" />
+      <entry key="M15" value="24.35395002503966" />
+      <entry key="M30" value="30.272771772439643" />
+      <entry key="H1" value="36.50795659776285" />
+      <entry key="H2" value="41.34881041276202" />
+      <entry key="H4" value="44.40664780606037" />
+      <entry key="D1" value="47.359767236631264" />
+      <entry key="W1" value="47.907466725850554" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.075793198521286E-250" />
+      <entry key="S2" value="5.544800604829848E-63" />
+      <entry key="S5" value="1.4924473347275717E-25" />
+      <entry key="S10" value="5.781991493973647E-13" />
+      <entry key="S30" value="1.8920180238483287E-4" />
+      <entry key="S60" value="0.027080152895388166" />
+      <entry key="M2" value="0.32777340776833686" />
+      <entry key="M5" value="1.4690288072008615" />
+      <entry key="M10" value="2.423662119807813" />
+      <entry key="M15" value="2.8640797302167513" />
+      <entry key="M30" value="3.3846549422843357" />
+      <entry key="H1" value="3.679469074463855" />
+      <entry key="H2" value="3.8363839407942075" />
+      <entry key="H4" value="3.917336691395369" />
+      <entry key="D1" value="3.986102466518344" />
+      <entry key="W1" value="3.9980116714607528" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.004489967354331728" />
+      <entry key="MS500" value="0.5614213829099693" />
+      <entry key="S2" value="1.5542535951781296" />
+      <entry key="S5" value="2.161103080780859" />
+      <entry key="S10" value="2.509677007335516" />
+      <entry key="S30" value="2.9617765951429056" />
+      <entry key="S60" value="4.538985296009971" />
+      <entry key="M2" value="9.046733518607283" />
+      <entry key="M5" value="17.875022324207624" />
+      <entry key="M10" value="23.88204434885185" />
+      <entry key="M15" value="27.20980793439931" />
+      <entry key="M30" value="33.652798315311294" />
+      <entry key="H1" value="40.1849652685382" />
+      <entry key="H2" value="45.18392503329452" />
+      <entry key="H4" value="48.32333969209336" />
+      <entry key="D1" value="51.34576079279483" />
+      <entry key="W1" value="51.90546280289465" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4,
@@ -39,15 +106,53 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
+    "git.auto.fetch.suggestion.counter": "1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "vcs.Git"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="The_Crystal_Caverns" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -63,9 +168,45 @@
       <option name="presentableId" value="Default" />
       <updated>1798433550874</updated>
     </task>
+    <task id="LOCAL-00001" summary="2026-12-27 - Loading first iteration of working combat">
+      <option name="closed" value="true" />
+      <created>1798433822383</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798433822383</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="2026-12-27 - Loading first iteration of working combat" />
+    <option name="LAST_COMMIT_MESSAGE" value="2026-12-27 - Loading first iteration of working combat" />
   </component>
 </project>

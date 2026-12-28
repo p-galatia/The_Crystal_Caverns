@@ -2,10 +2,10 @@ import random
 import sys
 
 class player:
-    def __init__(self, name, health, str, armor):
+    def __init__(self, name, health, strength, armor):
         self.name = name
         self.health = health
-        self.str_mod = str
+        self.str_mod = strength
         self.armor = armor
         # Creating inventory for player
         self.inventory = []
@@ -66,29 +66,29 @@ class item_object:
 
 
 if __name__ == '__main__':
+    enemy_turn = 0
+
     axe = weapon("Bronze Axe", 6, 0,0,0,0,0,0)
 
     new_player_name = input("What is your character's name?\n")
 
     p1 = player(new_player_name, 100, 5, 12)
 
-    p2 = player("Orc", 100, 9, 16)
+    p2 = player("Orc", 100, 4, 16)
 
     print(f"{p1.name} begins the game with {p1.health} total health!")
 
     p1.add_item(axe)
 
-    # p1.equip_weapon(axe)
-
     while p1.health > 0 and p2.health > 0:
-        p1.name = new_player_name
 
         action_to_do = input("What do you do?\n1. Attack\n2. List items\n3. Equip weapon\n99. End fight\n")
         if action_to_do == "1":
+            enemy_turn = 1
             print(f"Rolling D20 against {p2.name}'s AC:")
             dice_result = random.randint(1, 20)
 
-            if (p1.str_mod + dice_result > p2.armor):
+            if p1.str_mod + dice_result > p2.armor:
                 print("The hit succeeds!")
                 p1.attack(p2)
             else:
@@ -98,6 +98,7 @@ if __name__ == '__main__':
             p1.list_items()
 
         elif action_to_do == "3":
+            enemy_turn = 1
             wep_to_equip = input("What weapon do you want to equip?\n")
             p1.equip_weapon(wep_to_equip)
 
@@ -106,3 +107,16 @@ if __name__ == '__main__':
 
         else:
             print("That is not a valid action!")
+
+        # Enemy attacks if player has attacked or equipped a weapon
+        if enemy_turn == 1:
+            print(f"Rolling D20 against {p1.name}'s AC:")
+            dice_result = random.randint(1, 20)
+
+            if p2.str_mod + dice_result > p1.armor:
+                print("The hit succeeds!")
+                p2.attack(p1)
+            else:
+                print("The hit fails!")
+
+            enemy_turn = 0
