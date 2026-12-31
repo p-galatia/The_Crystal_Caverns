@@ -24,11 +24,18 @@ class player:
         self.inventory.append(item)
 
     def attack(self, target):
-#        target.take_damage(self.str_mod + equipped_weapon.power)
-        if self.equipped_weapon is None:
-            target.take_damage(self.str_mod)
+        print(f"Rolling D20 against {target.name}'s AC:")
+        dice_result = random.randint(1, 20)
+
+        if self.str_mod + dice_result > target.armor:
+            print("The hit succeeds!")
+            if self.equipped_weapon is None:
+                target.take_damage(self.str_mod)
+            else:
+                target.take_damage(self.str_mod + self.equipped_weapon.power)
         else:
-            target.take_damage(self.str_mod + self.equipped_weapon.power)
+            print("The hit fails!")
+
 
     def take_damage(self, damage):
         self.health -= damage
@@ -45,9 +52,13 @@ class player:
         for i in self.inventory:
             print(i.name)
 
-class weapon:
-    def __init__(self, weapon_name, power, str_mod, dex_mod, int_mod, wis_mod, cha_mod, con_mod):
-        self.name = weapon_name
+class item_object:
+    def __init__(self, name, item_value):
+        self.name = name
+        self.item_value = item_value
+
+class weapon(item_object):
+    def __init__(self, name, item_valuee, power, str_mod, dex_mod, int_mod, wis_mod, cha_mod, con_mod):
         self.power = power
         self.str_mod = str_mod
         self.dex_mod = dex_mod
@@ -56,19 +67,13 @@ class weapon:
         self.cha_mod = cha_mod
         self.con_mod = con_mod
 
-
-class item_object:
-    def __init__(self, name, item_value, benefit, benefit_value):
-        self.name = name
-        self.item_value = item_value
-        self.benefit = benefit
-        self.benefit_value = benefit_value
+        super().__init__(name, item_valuee)
 
 
 if __name__ == '__main__':
     enemy_turn = 0
 
-    axe = weapon("Bronze Axe", 6, 0,0,0,0,0,0)
+    axe = weapon("Bronze Axe", 6, 6,0, 0,0,0,0,0)
 
     new_player_name = input("What is your character's name?\n")
 
@@ -85,14 +90,7 @@ if __name__ == '__main__':
         action_to_do = input("What do you do?\n1. Attack\n2. List items\n3. Equip weapon\n99. End fight\n")
         if action_to_do == "1":
             enemy_turn = 1
-            print(f"Rolling D20 against {p2.name}'s AC:")
-            dice_result = random.randint(1, 20)
-
-            if p1.str_mod + dice_result > p2.armor:
-                print("The hit succeeds!")
-                p1.attack(p2)
-            else:
-                print("The hit fails!")
+            p1.attack(p2)
 
         elif action_to_do == "2":
             p1.list_items()
